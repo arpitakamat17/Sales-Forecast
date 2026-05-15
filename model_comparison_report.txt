@@ -1,0 +1,29 @@
+==================================================
+        SALES FORECASTING MODEL COMPARISON        
+==================================================
+
+Metrics Explained:
+- MAE:  Mean Absolute Error (lower is better)
+- RMSE: Root Mean Squared Error (lower is better, heavily penalizes large errors)
+- MAPE: Mean Absolute Percentage Error (lower is better)
+
+Model: ARIMA
+-------------------------
+  MAE: 17,533,809.8010
+  RMSE: 66,099,822.5216
+  MAPE: 35.2441
+
+
+Model: Linear Regression
+-------------------------
+  MAE: 12,005,148.9291
+  RMSE: 42,576,879.8327
+  MAPE: 29.3382
+
+
+Model: LSTM
+-------------------------
+  MAE: 14,386,781.3571
+  RMSE: 50,869,502.7859
+  MAPE: 31.7722
+
